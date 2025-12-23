@@ -1,0 +1,20 @@
+:root {
+  --bg-dark: #121214;       /* Fundo Preto */
+  --bg-card: #202024;       /* Fundo dos Cards */
+  --text-primary: #e1e1e6;  /* Texto Claro */
+  --text-secondary: #a8a8b3;/* Texto Cinza */
+  --gold-primary: #D4AF37;  /* Ouro Branco */
+  --gold-glow: rgba(212, 175, 55, 0.15);
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-dark);
+  color: var(--text-primary);
+  font-family: 'Inter', sans-serif;
+}
+
+/* Scrollbar bonita */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: var(--bg-dark); }
+::-webkit-scrollbar-thumb { background: #333; border-radius: 4px; }
